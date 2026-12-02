@@ -1,0 +1,17 @@
+import { ethers } from "ethers";
+const base = new ethers.JsonRpcProvider("https://base-sepolia-rpc.publicnode.com", 84532);
+const base2 = new ethers.JsonRpcProvider("https://sepolia.base.org", 84532);
+const lasna = new ethers.JsonRpcProvider("https://lasna-rpc.rnk.dev/", 5318007);
+const VAULT = "0x83264080D6B71CbE27D7A775b7704aeB3295eB56";
+const RSC = "0xE4F086C04310079f08302dCAc7c786f3132aFF9F";
+const openTx = "0x440a7aaa808c936bc71f8bae2b204d3c481d96d9dfad42da0e4d75a2b203cdce";
+const rc = await base2.getTransactionReceipt(openTx);
+console.log("open block:", rc.blockNumber);
+const executedTopic = ethers.id("ProtectionExecuted(uint256,address,uint256,uint256)");
+const logs = await base.getLogs({ address: VAULT, fromBlock: rc.blockNumber, topics: [executedTopic] });
+console.log("ProtectionExecuted logs (publicnode):", JSON.stringify(logs.map(l => ({ tx: l.transactionHash, block: l.blockNumber })), null, 1));
+const trigTopic = ethers.id("ProtectionTriggered(uint256,uint256,uint256)");
+const llogs = await lasna.getLogs({ address: RSC, fromBlock: 0, topics: [trigTopic] }).catch(e => "ERR " + e.message.slice(0,100));
+console.log("Lasna ProtectionTriggered:", JSON.stringify(llogs)?.slice(0, 400));
+const vbal = await base2.getBalance(VAULT);
+console.log("vault balance:", ethers.formatEther(vbal));

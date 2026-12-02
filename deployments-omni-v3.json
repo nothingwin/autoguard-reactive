@@ -1,0 +1,41 @@
+{
+  "stack": "Omni (reactive-lib-omni, system contract 0x8888…)",
+  "systemContract": "0x8888888888888888888888888888888888888888",
+  "callbackProxyBaseSepolia": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+  "feed": "0xE4F086C04310079f08302dCAc7c786f3132aFF9F",
+  "rsc": {
+    "address": "0x2d11831d83B358142Db4aa9098108BB24454eA41",
+    "tx": "0x1150911f2af496e2d64130bf6019a0a37f03648d5bf1a05347db38f1ef78d910",
+    "chain": "Reactive Lasna",
+    "funded": "0.8 lREACT",
+    "artifact": "AutoGuardReactiveV2"
+  },
+  "vault": {
+    "address": "0x254F0501513aDfB011901253F1e863Df1A9cfB00",
+    "tx": "0x60692b876508f39119574e971384a77b0c0cdd1a76881f805758c65974e823f5",
+    "chain": "Base Sepolia",
+    "artifact": "GuardedVaultV3"
+  },
+  "funding": {
+    "depositToTx": "0x1967aec9920c77fae456e6c00f7ee604a4f27cd19d1b5a9af36d66d22f36b523",
+    "depositToAmount": "0.01 ETH",
+    "floatTx": "0x5f633a95847724e843dea37abf8407b13b7916b48178cc9a937e6d0a570e39b6",
+    "floatAmount": "0.005 ETH"
+  },
+  "setVaultTx": "0x150a2261a51581db3bee34161df1db04625c36d378574d33163c856a082ae8d1",
+  "supersedes": "deployments-omni.json (v2 vault had wrong feed method getPrice(); callback failed, see CallbackFailure tx 0x571bc6e578c23e8946760c4a3c9a9d731f37e62fee53dce43281039dfbce9b75)",
+  "loop": {
+    "openPositionTx": "0xb1dc616462e171062db4f5df5203934e2b394b992f805ea464a1bac0fbb5bc3f",
+    "positionId": 1,
+    "setPrice1900Tx": "0xa25611820b0f1ba102eacbf0f2cfae3ae5417f869d5942f274a95595a4adc6fd",
+    "preflightSimAt1900": "revert \"price above stop\"",
+    "stillActiveAt1900": true,
+    "setPrice1600Tx": "0x3d9c2f8105069beeb3d76da64fee063536b7c85f2b025fefc769b0644e2ca535",
+    "preflightSimAt1600": "success",
+    "positionTrackedTx": "0x202553dea030c1f30e4c72fcd2168a9ee83e78133556e68562fe00da54bb0e76",
+    "reactiveTxLasna": "0xe7c7fa1fb94f49478583514ff9fb9765212810a6aa9b1ba64f9c25ec8e27eae0",
+    "callbackTxBase": "0x54ca181476abf6304df526f35893cefc351a8a08deed72eff596809df0d21757",
+    "protectionExecutedBlock": 66559084,
+    "closedAt1600": true
+  }
+}

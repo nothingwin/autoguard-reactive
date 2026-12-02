@@ -1,0 +1,11 @@
+{
+  "name": "autoguard-reactive-omni",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AutoGuard — set-and-forget stop-loss protection on Base Sepolia, powered by a Reactive Smart Contract on Reactive Lasna (Reactive Omni Buildathon, Set It and Forget It track)",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.26"
+  }
+}

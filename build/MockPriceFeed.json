@@ -1,0 +1,68 @@
+{
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "initialPrice",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "newPrice",
+          "type": "uint256"
+        }
+      ],
+      "name": "PriceUpdated",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "price",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "newPrice",
+          "type": "uint256"
+        }
+      ],
+      "name": "setPrice",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b50604051610212380380610212833981016040819052602b91607f565b5f80546001600160a01b0319163317905560018190556040517f66cbca4f3c64fecf1dcb9ce094abcf7f68c3450a1d4e3a8e917dd621edb4ebe09060729083815260200190565b60405180910390a1506095565b5f60208284031215608e575f5ffd5b5051919050565b610170806100a25f395ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c80638da5cb5b1461004357806391b7f5ed14610072578063a035b1fe14610087575b5f5ffd5b5f54610055906001600160a01b031681565b6040516001600160a01b0390911681526020015b60405180910390f35b610085610080366004610123565b61009e565b005b61009060015481565b604051908152602001610069565b5f546001600160a01b031633146100e85760405162461bcd60e51b815260206004820152600a6024820152696f776e6572206f6e6c7960b01b604482015260640160405180910390fd5b60018190556040518181527f66cbca4f3c64fecf1dcb9ce094abcf7f68c3450a1d4e3a8e917dd621edb4ebe09060200160405180910390a150565b5f60208284031215610133575f5ffd5b503591905056fea2646970667358221220782641b746acc967cd4714d8bb22f8180e12e8ba389ff82ced0163d0828b6c5564736f6c63430008270033"
+}

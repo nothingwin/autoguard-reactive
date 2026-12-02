@@ -1,0 +1,31 @@
+{
+  "stack": "Omni (reactive-lib-omni, system contract 0x8888…)",
+  "systemContract": "0x8888888888888888888888888888888888888888",
+  "callbackProxyBaseSepolia": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+  "feed": "0xE4F086C04310079f08302dCAc7c786f3132aFF9F",
+  "rsc": {
+    "address": "0x83264080D6B71CbE27D7A775b7704aeB3295eB56",
+    "tx": "0x2d9b85426493fb5192e66648c64f73bdacf3516ec38ad8556771808a82aec75f",
+    "chain": "Reactive Lasna",
+    "funded": "2 lREACT"
+  },
+  "vault": {
+    "address": "0x42A2cb2b458Cb36b95A87aa681d2B49906f15d74",
+    "tx": "0xbd894b017fd4f2d7eea9acd2804b0f69985bce681e5da3f2617d27d816e4b054",
+    "chain": "Base Sepolia"
+  },
+  "funding": {
+    "depositToTx": "0xc68e8ccb88bac0bf3dbd604ee58a0ff6b03996b1805d64593a48dc0ae9f0baba",
+    "depositToAmount": "0.01 ETH",
+    "floatTx": "0xf6628b7f9d6410b12c4411d611800c5d989fb4a2230287ee6d156b3b6481bd47",
+    "floatAmount": "0.005 ETH"
+  },
+  "setVaultTx": "0x45b2918f1b1ced7e279de4a397db9263cd6ae160174dcb2e9537b3941a08c0d3",
+  "loop": {
+    "openPositionTx": "0x21231fd472dbc8ef875a26ceb8f19c28f5f9eced1074b28124ec9fd86c360c6f",
+    "positionId": 1,
+    "setPrice1900Tx": "0x065c2d7742ceb7a5038e4d35f3c71b933ae46b9cb5f45eabc25436e232a95e31",
+    "stillActiveAt1900": true,
+    "setPrice1600Tx": "0xfd88904c09acf00c881f1ce16006b718637c01d0780d5ff9e531f61a7c4d1f24"
+  }
+}
