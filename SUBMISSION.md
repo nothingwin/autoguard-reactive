@@ -33,7 +33,7 @@ Deposit, pick a stop price, walk away: a Reactive Smart Contract watches the mar
 Reactive Smart Contracts, Automation, DeFi, Stop-Loss, Base Sepolia, Solidity
 
 ## Links
-- GitHub repo: https://github.com/nothingwin/autoguard _(repo lokal ter-commit; menunggu pembuatan repo publik + push)_
+- GitHub repo: https://github.com/nothingwin/autoguard-reactive _(repo lokal ter-commit (branch `main`, remote + SSH sudah dikonfigurasi & terverifikasi); menunggu pembuatan repo kosong di github.com/new lalu `git push -u origin main` — lihat CHECKLIST-SUBMIT.md)_
 - Demo video: _(upload <3 mnt, isi URL-nya di sini)_
 
 ## Team
